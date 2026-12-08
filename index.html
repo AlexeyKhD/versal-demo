@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Аренда банкетных залов в Воронеже | Версаль</title>
-<meta content="Аренда банкетных и конференц-залов «Версаль» в Воронеже для свадеб, корпоративов и юбилеев. Панорамный вид, до 200 гостей на банкете и до 280 на фуршете. Узнайте условия аренды и свободную дату." name="description"/>
+<meta content="Аренда банкетных и конференц-залов «Версаль» в Воронеже для свадеб, корпоративов, юбилеев и форумов. Панорамный вид на водохранилище, банкет до 400, конференция до 600 и фуршет до 1200 гостей. Узнайте условия аренды и свободную дату." name="description"/>
 <link href="./assets/fonts/fonts.css" rel="stylesheet"/>
 <style>
     :root {
@@ -888,7 +888,7 @@
       }
     }
   </style>
-<meta content="#ffffff" name="theme-color"/><meta content="website" property="og:type"/><meta content="ru_RU" property="og:locale"/><meta content="Аренда банкетных залов в Воронеже | Версаль" property="og:title"/><meta content="Аренда банкетных и конференц-залов «Версаль» в Воронеже для свадеб, корпоративов и юбилеев. Панорамный вид, до 200 гостей на банкете и до 280 на фуршете. Узнайте условия аренды и свободную дату." property="og:description"/><!-- После выбора домена: canonical, og:url, абсолютный og:image, robots.txt и sitemap.xml. --><style>
+<meta content="#ffffff" name="theme-color"/><meta content="website" property="og:type"/><meta content="ru_RU" property="og:locale"/><meta content="Аренда банкетных залов в Воронеже | Версаль" property="og:title"/><meta content="Аренда банкетных и конференц-залов «Версаль» в Воронеже для свадеб, корпоративов, юбилеев и форумов. Панорамный вид на водохранилище, банкет до 400, конференция до 600 и фуршет до 1200 гостей. Узнайте условия аренды и свободную дату." property="og:description"/><!-- После выбора домена: canonical, og:url, абсолютный og:image, robots.txt и sitemap.xml. --><style>
 /* Responsive conversion-focused refinement */
 :root{--bg-page:#f8f6f1;--ink-primary:#232822;--ink-secondary:#4e554d;--ink-muted:#646b62;--bg-dark:#202922;--bg-dark-card:#29342b;--brass:#83602f;--brass-hover:#6b4b22;--brass-subtle:#eee5d7;--radius-sm:6px;--radius-md:10px;--radius-lg:14px;--container:1280px;--border-subtle:rgba(35,40,34,.14)}
 html{scroll-padding-top:96px;scroll-behavior:smooth}body{overflow-x:visible}main{display:block}img{color:transparent}.container{padding-inline:clamp(16px,3.4vw,48px)}.section{padding:clamp(48px,7vw,100px) 0}.section-header{margin-bottom:clamp(25px,4vw,48px)}.section-title{font-size:clamp(32px,4vw,52px);font-weight:600;letter-spacing:-.025em;text-wrap:balance}.section-subtitle{letter-spacing:.13em;font-size:12px}.section-intro{max-width:750px;font-size:clamp(15px,1.45vw,17px)}.text-center .section-intro{margin-inline:auto}.btn{min-height:46px;line-height:1.25;padding:13px 20px;border-radius:6px;letter-spacing:0}.btn-brass{background:#83602f;color:white}.btn-brass:hover{background:#6b4b22}.btn-outline{border-color:#b8b4aa}.btn:focus-visible,a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #b07d39;outline-offset:3px}.skip-link{position:fixed;left:12px;top:-100px;z-index:1000;background:white;padding:12px}.skip-link:focus{top:10px}
@@ -1088,6 +1088,150 @@ body{font-family:var(--font-sans);font-size:16px;line-height:1.55}.container{pad
     max-width: 340px;
   }
 }
+/* Stage 1 layout refinements */
+.hall-specs {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px 20px;
+}
+.hall-specs .spec-item:nth-child(-n+3) {
+  display: flex;
+  flex-direction: column-reverse;
+}
+.hall-specs .spec-item:nth-child(-n+3) .spec-value {
+  font-family: var(--font-display);
+  font-size: clamp(24px, 2.5vw, 36px);
+  line-height: 1.08;
+  font-weight: 500;
+  letter-spacing: -.035em;
+}
+.hall-specs .spec-item:nth-child(-n+3) .spec-label {
+  margin: 5px 0 0;
+}
+.hall-meta-specs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 24px;
+  padding: 0 0 15px;
+  margin: -6px 0 18px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.subhall-card#conference {
+  grid-column: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 18px;
+  border-top: 0;
+  padding: 68px 0 34px;
+  border-bottom: 0;
+}
+.subhall-card#conference .subhall-img-wrapper {
+  aspect-ratio: 1.48;
+}
+.subhall-card#conference-1 {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+  gap: clamp(18px, 4vw, 56px);
+  align-items: center;
+  border-top: 1px solid var(--border-subtle);
+  padding: 28px 0 0;
+  border-bottom: 0;
+}
+.subhall-card#conference-1 .subhall-body {
+  display: contents;
+}
+.carousel-counter {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 10;
+  padding: 4px 10px;
+  border-radius: 2px;
+  background: rgba(23, 43, 54, 0.72);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  backdrop-filter: blur(4px);
+  pointer-events: none;
+}
+.carousel-dots {
+  width: fit-content;
+  margin-inline: auto;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(23, 43, 54, 0.45);
+  backdrop-filter: blur(4px);
+}
+.card-carousel {
+  cursor: pointer;
+}
+.trust-section {
+  background: var(--bg-page);
+  border-top: 1px solid var(--border-subtle);
+}
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+.trust-slot {
+  aspect-ratio: 16 / 9;
+  border: 1px dashed rgba(32, 60, 75, 0.28);
+  border-radius: 2px;
+  background: #f8f9f9;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+@media (max-width: 1000px) {
+  .trust-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 767px) {
+  .hall-specs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 16px;
+  }
+  .hall-specs .spec-item:nth-child(3) {
+    grid-column: 1 / -1;
+  }
+  .hall-meta-specs {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .subhall-card#conference {
+    padding: 24px 0;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .subhall-card#conference .subhall-img-wrapper {
+    aspect-ratio: 1.65;
+  }
+  .subhall-card#conference-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    border-top: 0;
+    padding: 24px 0 0;
+  }
+  .subhall-card#conference-1 .subhall-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .trust-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
 </style></head>
 <body><a class="skip-link" href="#main">К содержанию</a>
 <!-- HEADER -->
@@ -1109,7 +1253,7 @@ body{font-family:var(--font-sans);font-size:16px;line-height:1.55}.container{pad
 <a class="btn btn-brass" data-intent="rental" href="#book">Забронировать зал</a>
 </div>
 <button aria-controls="navigation" aria-expanded="false" aria-label="Открыть меню" class="menu-toggle" type="button"><span></span><span></span></button></div>
-</header><main id="main"><section aria-labelledby="hero-title" class="hero"><div class="hero-stage"><div class="hero-photo"><img alt="Банкетный зал комплекса Версаль в Воронеже" class="hero-bg" data-fallback-src="./assets/web/versal-hall-main.jpg" decoding="async" fetchpriority="high" height="666" src="./assets/web/hero-versal-pano.jpg" width="1000"/><span aria-hidden="true" class="hero-photo-fallback">Фотография комплекса «Версаль»</span></div><div class="hero-panel"><div class="hero-location"><span aria-hidden="true" class="location-dot"></span> Воронеж · Детский переулок, 26</div><h1 class="hero-title" id="hero-title">Аренда банкетных залов в Воронеже</h1><p class="hero-description">Свадьбы, корпоративы, юбилеи и конференции с видом на водохранилище.</p><div class="hero-actions"><a class="btn btn-brass" data-intent="rental" href="#book">Узнать стоимость аренды</a><a class="hero-secondary" href="#halls">Посмотреть залы</a></div></div></div><div aria-label="Быстрый выбор площадки" class="container venue-index"><a href="#versal"><span>Версаль</span><small>До 200 гостей · банкет</small></a><a href="#eldorado"><span>Эльдорадо</span><small>До 60 гостей</small></a><a href="#vip"><span>VIP-зал</span><small>До 25 гостей</small></a><a href="#conference"><span>Конференц-зал «Амфитеатр»</span><small>50–160 участников</small></a></div></section><section class="section" id="halls">
+</header><main id="main"><section aria-labelledby="hero-title" class="hero"><div class="hero-stage"><div class="hero-photo"><img alt="Банкетный зал комплекса Версаль в Воронеже" class="hero-bg" data-fallback-src="./assets/web/versal-hall-main.jpg" decoding="async" fetchpriority="high" height="666" src="./assets/web/hero-versal-pano.jpg" width="1000"/><span aria-hidden="true" class="hero-photo-fallback">Фотография комплекса «Версаль»</span></div><div class="hero-panel"><div class="hero-location"><span aria-hidden="true" class="location-dot"></span> Воронеж · Детский переулок, 26</div><h1 class="hero-title" id="hero-title">Аренда банкетных залов в Воронеже</h1><p class="hero-description">Свадьбы, корпоративы, юбилеи и конференции с видом на водохранилище.</p><div class="hero-actions"><a class="btn btn-brass" data-intent="rental" href="#book">Узнать стоимость аренды</a><a class="hero-secondary" href="#halls">Посмотреть залы</a></div></div></div><div aria-label="Быстрый выбор площадки" class="container venue-index"><a href="#versal"><span>Версаль</span><small>Банкет до 400 · театр до 600 · фуршет до 1200</small></a><a href="#eldorado"><span>Эльдорадо</span><small>Банкет до 65 · театр и фуршет до 100</small></a><a href="#conference"><span>Конференц-зал «Амфитеатр»</span><small>167 мест · театральная рассадка</small></a><a href="#conference-1"><span>Конференц-зал №1</span><small>Конференция до 50 · банкет до 30</small></a></div></section><section class="section" id="halls">
 <div class="container">
 <div class="section-header">
 <h2 class="section-title">Банкетные и конференц-залы</h2>
@@ -1119,6 +1263,7 @@ body{font-family:var(--font-sans);font-size:16px;line-height:1.55}.container{pad
 <div class="hall-grid">
 <div class="hall-visuals">
 <div class="card-carousel" data-carousel>
+<span class="carousel-counter" aria-live="polite">1 / 4</span>
 <div class="carousel-track">
 <div class="carousel-slide">
 <img alt="Банкетный зал «Версаль» — панорама главного зала" class="carousel-img" decoding="async" height="650" loading="lazy" src="./assets/web/versal-hall-main.jpg" width="1000"/>
@@ -1144,19 +1289,25 @@ body{font-family:var(--font-sans);font-size:16px;line-height:1.55}.container{pad
 <div class="hall-info">
 <div>
 <h3 class="hall-name">Банкетный зал «Версаль»</h3>
-<p class="hall-desc">Светлый зал в классическом интерьере с панорамными окнами и свободной планировкой без колонн. Подходит для больших свадеб, корпоративов и торжественных банкетов.</p>
+<p class="hall-desc">Многофункциональный светлый зал с панорамными окнами и свободной планировкой без колонн. Подходит для крупных свадеб, корпоративов, торжественных банкетов, а также деловых форумов и конференций.</p>
 <div class="hall-specs">
 <div class="spec-item">
-<span class="spec-label">Банкетная посадка</span>
-<span class="spec-value">до 200 персон</span>
+<span class="spec-label">Банкетная рассадка</span>
+<span class="spec-value">до 400 персон</span>
 </div>
 <div class="spec-item">
-<span class="spec-label">Фуршетный формат</span>
-<span class="spec-value">до 280 персон</span>
+<span class="spec-label">Театральная рассадка</span>
+<span class="spec-value">до 600 персон</span>
 </div>
+<div class="spec-item">
+<span class="spec-label">Фуршет без рассадки</span>
+<span class="spec-value">до 1200 персон</span>
+</div>
+</div>
+<div class="hall-meta-specs">
 <div class="spec-item">
 <span class="spec-label">Выход на воздух</span>
-<span class="spec-value">Смотровая ротонда</span>
+<span class="spec-value">Смотровая площадка, терраса, ротонда</span>
 </div>
 <div class="spec-item">
 <span class="spec-label">Оснащение</span>
@@ -1165,9 +1316,9 @@ body{font-family:var(--font-sans);font-size:16px;line-height:1.55}.container{pad
 </div>
 <ul class="hall-features-list">
 <li>Панорамный вид на водохранилище</li>
-<li>Просторный танцпол</li>
-<li>Зона для фуршета и встречи гостей</li>
-<li>Собственная гардеробная и санитарные узлы на этаже</li>
+<li>Гибкая трансформация под банкет, конференцию и фуршет</li>
+<li>Просторный танцпол и зона для встречи гостей</li>
+<li>Собственная гардеробная и полноценная инфраструктура на этаже</li>
 </ul>
 </div>
 <div class="hall-action-row">
@@ -1182,6 +1333,7 @@ body{font-family:var(--font-sans);font-size:16px;line-height:1.55}.container{pad
 <article class="subhall-card" id="eldorado">
 <div class="subhall-img-wrapper">
 <div class="card-carousel" data-carousel>
+<span class="carousel-counter" aria-live="polite">1 / 3</span>
 <div class="carousel-track">
 <div class="carousel-slide">
 <img alt="Банкетный зал «Эльдорадо» — зал-корабль" class="carousel-img" decoding="async" height="650" loading="lazy" src="./assets/web/eldorado-hall-main.jpg" width="1000"/>
@@ -1202,52 +1354,19 @@ body{font-family:var(--font-sans);font-size:16px;line-height:1.55}.container{pad
 <span aria-hidden="true" class="photo-fallback">Фото зала «Эльдорадо»</span></div>
 <div class="subhall-body">
 <div>
-<h3 class="subhall-title">Банкетный зал «Эльдорадо»</h3><p class="room-capacity">До <strong>60</strong> гостей</p>
-<p class="subhall-text">Зал «Корабль» с выходом на смотровую террасу. Для камерных свадеб, юбилеев, выпускных и семейных торжеств.</p>
+<h3 class="subhall-title">Банкетный зал «Эльдорадо»</h3><p class="room-capacity">Банкет до <strong>65</strong> · Конференция и фуршет до <strong>100</strong> гостей</p>
+<p class="subhall-text">Отдельно стоящий зал «Корабль» с выходом на смотровую террасу. Подходит для камерных свадеб, юбилеев, выпускных, а также деловых форумов и презентаций. В здании предусмотрен собственный зал для приёма пищи и полноценная инфраструктура для гостей.</p>
 </div>
 <div>
 <a class="btn btn-outline" data-hall="eldorado" data-intent="rental" href="#book">Условия аренды</a>
 <a aria-controls="estimate" aria-haspopup="dialog" class="estimate-link" data-hall="eldorado" href="#estimate">Рассчитать смету банкета</a></div>
 </div>
 </article>
-<!-- VIP HALL -->
-<article class="subhall-card" id="vip">
-<div class="subhall-img-wrapper">
-<div class="card-carousel" data-carousel>
-<div class="carousel-track">
-<div class="carousel-slide">
-<img alt="Камерный VIP-зал — банкетная рассадка" class="carousel-img" decoding="async" height="650" loading="lazy" src="./assets/web/vip-hall-main.jpg" width="1000"/>
-</div>
-<div class="carousel-slide">
-<img alt="Камерный VIP-зал — лаунж-зона" class="carousel-img" decoding="async" height="650" loading="lazy" src="./assets/web/vip-hall-lounge.jpg" width="1000"/>
-</div>
-<div class="carousel-slide">
-<img alt="Камерный VIP-зал — персональная сервировка" class="carousel-img" decoding="async" height="650" loading="lazy" src="./assets/web/vip-hall-table.jpg" width="1000"/>
-</div>
-</div>
-<div class="carousel-dots" aria-label="Фотографии VIP-зала">
-<button aria-current="true" aria-label="Фото 1" class="carousel-dot is-active" data-index="0" type="button"></button>
-<button aria-current="false" aria-label="Фото 2" class="carousel-dot" data-index="1" type="button"></button>
-<button aria-current="false" aria-label="Фото 3" class="carousel-dot" data-index="2" type="button"></button>
-</div>
-</div>
-<span aria-hidden="true" class="photo-fallback">Фото VIP-зала</span></div>
-<div class="subhall-body">
-<div>
-<h3 class="subhall-title">Камерный VIP-зал</h3><p class="room-capacity">До <strong>25</strong> гостей</p>
-<p class="subhall-text">
-                Приватный зал повышенной комфортности с отдельной зоной отдыха. Создан для конфиденциальных бизнес-переговоров, статусных семейных событий и дегустаций.
-              </p>
-</div>
-<div>
-<a class="btn btn-outline" data-hall="vip" data-intent="rental" href="#book">Условия аренды</a>
-<a aria-controls="estimate" aria-haspopup="dialog" class="estimate-link" data-hall="vip" href="#estimate">Рассчитать смету банкета</a></div>
-</div>
-</article>
-<!-- CONFERENCE CENTER -->
+<!-- CONFERENCE AMPHITHEATER -->
 <article class="subhall-card" id="conference">
 <div class="subhall-img-wrapper">
 <div class="card-carousel" data-carousel>
+<span class="carousel-counter" aria-live="polite">1 / 4</span>
 <div class="carousel-track">
 <div class="carousel-slide">
 <img alt="Конференц-зал «Амфитеатр» — зрительный зал с рядами кресел и подсветкой ступеней" class="carousel-img" decoding="async" height="683" loading="lazy" src="./assets/web/amphitheater-main.jpg" width="1024"/>
@@ -1272,13 +1391,26 @@ body{font-family:var(--font-sans);font-size:16px;line-height:1.55}.container{pad
 <span aria-hidden="true" class="photo-fallback">Фото конференц-зала «Амфитеатр»</span></div>
 <div class="subhall-body">
 <div>
-<h3 class="subhall-title">Конференц-зал «Амфитеатр»</h3><p class="room-capacity"><strong>50–160</strong> участников</p>
+<h3 class="subhall-title">Конференц-зал «Амфитеатр»</h3><p class="room-capacity"><strong>167</strong> мест · только театральная рассадка</p>
 <p class="subhall-text">
-                Площадь 265 м² с амфитеатром и сценой, а также конференц-зал №1. Проведение отраслевых форумов, презентаций и тренингов с организацией питания и расселением участников.
+                Площадь 265 м², сцена, трибуна и экран для презентаций, 167 стационарных кресел в театральной рассадке. Проведение отраслевых форумов, конференций и тренингов с организацией питания и расселением участников.
               </p>
 </div>
 <div>
 <a class="btn btn-outline" data-hall="conference" data-intent="rental" href="#book">Условия аренды</a>
+</div>
+</div>
+</article>
+<!-- CONFERENCE HALL 1 -->
+<article class="subhall-card" id="conference-1">
+<div class="subhall-body">
+<div>
+<h3 class="subhall-title">Конференц-зал №1</h3><p class="room-capacity">Конференция до <strong>50</strong> · Банкет до <strong>30</strong> гостей</p>
+<p class="subhall-text">Деловой зал в здании комплекса «Версаль» для камерных конференций, семинаров, стратегических сессий и банкетных встреч.</p>
+</div>
+<div>
+<a class="btn btn-outline" data-hall="conference-1" data-intent="rental" href="#book">Условия аренды</a>
+<a aria-controls="estimate" aria-haspopup="dialog" class="estimate-link" data-hall="conference-1" href="#estimate">Рассчитать смету банкета</a>
 </div>
 </div>
 </article>
@@ -1293,13 +1425,13 @@ body{font-family:var(--font-sans);font-size:16px;line-height:1.55}.container{pad
 <div class="infra-card">
 <div>
 <h3 class="infra-title">Гостиница «Версаль» 3★</h3>
-<p class="infra-desc">Номера для молодожёнов, иногородних гостей и участников конференций в здании комплекса.</p>
+<p class="infra-desc">Номера для молодожёнов, иногородних гостей и участников конференций в здании комплекса, а также сауна.</p>
 </div>
 </div>
 <div class="infra-card">
 <div>
-<h3 class="infra-title">Смотровая ротонда</h3>
-<p class="infra-desc">Открытая площадка с видом на водохранилище для выездных регистраций, фотосессий и фуршетов.</p>
+<h3 class="infra-title">Смотровая площадка, терраса, ротонда</h3>
+<p class="infra-desc">Открытая смотровая площадка и терраса с видом на водохранилище, а также ротонда — беседка для выездных регистраций, фотосессий и фуршетов.</p>
 </div>
 </div>
 <div class="infra-card">
@@ -1360,6 +1492,22 @@ body{font-family:var(--font-sans);font-size:16px;line-height:1.55}.container{pad
 </div>
 </div>
 </section>
+<section class="section trust-section" id="trust">
+<div class="container">
+<div class="section-header">
+<h2 class="section-title">Нам доверяют</h2>
+<p class="section-intro">Раздел подготовлен к наполнению — логотипы компаний-клиентов и партнёров будут размещены после согласования списка.</p>
+</div>
+<div class="trust-grid" aria-label="Сетка логотипов клиентов (в подготовке)">
+<div class="trust-slot">Логотип компании</div>
+<div class="trust-slot">Логотип компании</div>
+<div class="trust-slot">Логотип компании</div>
+<div class="trust-slot">Логотип компании</div>
+<div class="trust-slot">Логотип компании</div>
+<div class="trust-slot">Логотип компании</div>
+</div>
+</div>
+</section>
 <section class="section" id="reviews" style="background: var(--bg-card); border-top: 1px solid var(--border-subtle);">
 <div class="container">
 <div class="section-header">
@@ -1407,7 +1555,7 @@ body{font-family:var(--font-sans);font-size:16px;line-height:1.55}.container{pad
 </div>
 </div>
 </div>
-</section><section class="section booking-section" id="book"><div class="container"><div class="booking-box"><div class="request-heading"><h2 class="section-title" id="rental-title">Уточнить стоимость и свободную дату</h2><p>Оставьте контакты — менеджер уточнит свободные даты, стоимость и условия аренды.</p><div class="rental-aside"><p class="request-switch">Планируете банкет с меню? <a aria-controls="estimate" aria-haspopup="dialog" href="#estimate">Запросить смету</a></p></div><p class="direct-contact">Или позвоните: <a href="tel:+74733334733">+7 (473) 333-47-33</a></p></div><form action="#book" class="request-form" data-kind="rental" id="leadForm" method="post"><div class="form-grid"><div class="form-group"><label for="r-name">Ваше имя</label><input autocomplete="name" class="form-control" id="r-name" maxlength="100" name="name" placeholder="Как к вам обращаться?" required="" type="text"/></div><div class="form-group"><label for="r-phone">Телефон</label><input autocomplete="tel" class="form-control" id="r-phone" inputmode="tel" maxlength="30" name="phone" placeholder="+7 (___) ___-__-__" required="" type="tel"/></div><details class="form-extra form-full"><summary>Добавить детали аренды <span>необязательно</span></summary><div class="extra-grid"><div class="form-group"><label for="r-hall">Интересующий зал</label><select class="form-control" id="r-hall" name="hall"><option value="">Помогите выбрать зал</option><option value="versal">Версаль</option><option value="eldorado">Эльдорадо</option><option value="vip">VIP-зал</option><option value="conference">Конференц-зал «Амфитеатр»</option></select></div><div class="form-group"><label for="r-date">Дата (если известна)</label><input class="form-control" id="r-date" name="date" type="date"/></div><div class="form-group"><label for="r-guests">Количество гостей</label><input class="form-control" id="r-guests" inputmode="numeric" max="10000" min="1" name="guests" placeholder="Например, 80" type="number"/></div><div class="form-group"><label for="r-event_type">Формат события</label><select class="form-control" id="r-event_type" name="event_type"><option value="">Выберите формат</option><option value="wedding">Свадьба</option><option value="corporate">Корпоратив</option><option value="anniversary">Юбилей / банкет</option><option value="prom">Выпускной</option><option value="other">Другое</option><option value="conference">Конференция / семинар</option></select></div></div></details><div class="form-group form-full"><input name="intent" type="hidden" value="rental"/><label class="consent"><input name="consent" required="" type="checkbox"/><span>Согласен на обработку персональных данных для ответа на заявку.</span></label><button class="btn btn-brass submit-btn" disabled="" type="submit">Узнать условия аренды</button><p aria-live="polite" class="form-status" role="status"></p><p class="form-note">Отправка запроса не означает бронирование даты.</p></div></div><noscript>Для онлайн-заявки необходим JavaScript. Позвоните +7 (473) 333-47-33.</noscript></form></div></div></section></main><dialog aria-describedby="estimate-description" aria-labelledby="estimate-title" class="estimate-dialog" id="estimate"><div class="estimate-inner"><div class="dialog-heading"><h2 id="estimate-title">Рассчитать смету банкета</h2><button aria-label="Закрыть форму" class="dialog-close" type="button"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="22"><path d="M5 5l14 14M19 5L5 19"></path></svg></button></div><p id="estimate-description">Менеджер подготовит предварительный расчёт с учётом зала, количества гостей и меню.</p><form action="#estimate" class="request-form" data-kind="estimate" id="estimateForm" method="post"><div class="form-grid"><div class="form-group"><label for="e-guests">Количество гостей</label><input class="form-control" id="e-guests" inputmode="numeric" max="10000" min="1" name="guests" placeholder="Например, 80" required="" type="number"/></div><div class="form-group"><label for="e-event_type">Формат события</label><select class="form-control" id="e-event_type" name="event_type" required=""><option value="">Выберите формат</option><option value="wedding">Свадьба</option><option value="corporate">Корпоратив</option><option value="anniversary">Юбилей / банкет</option><option value="prom">Выпускной</option><option value="other">Другое</option></select></div><div class="form-group"><label for="e-hall">Интересующий зал</label><select class="form-control" id="e-hall" name="hall"><option value="">Помогите выбрать зал</option><option value="versal">Версаль</option><option value="eldorado">Эльдорадо</option><option value="vip">VIP-зал</option></select></div><div class="form-group"><label for="e-name">Ваше имя</label><input autocomplete="name" class="form-control" id="e-name" maxlength="100" name="name" placeholder="Как к вам обращаться?" required="" type="text"/></div><div class="form-group"><label for="e-phone">Телефон</label><input autocomplete="tel" class="form-control" id="e-phone" inputmode="tel" maxlength="30" name="phone" placeholder="+7 (___) ___-__-__" required="" type="tel"/></div><details class="estimate-extra form-full"><summary>Дата и пожелания <span>необязательно</span></summary><div class="estimate-extra-fields"><div class="form-group"><label for="e-date">Дата (если известна)</label><input class="form-control" id="e-date" name="date" type="date"/></div><div class="form-group"><label for="e-comment">Пожелания (необязательно)</label><textarea class="form-control" id="e-comment" maxlength="1000" name="comment" placeholder="Меню, бюджет на гостя, особенности рассадки"></textarea></div></div></details><div class="form-group form-full"><input name="intent" type="hidden" value="estimate"/><label class="consent"><input name="consent" required="" type="checkbox"/><span>Согласен на обработку персональных данных для ответа на заявку.</span></label><button class="btn btn-brass submit-btn" disabled="" type="submit">Получить смету банкета</button><p aria-live="polite" class="form-status" role="status"></p><p class="form-note">Отправка запроса не означает бронирование даты.</p></div></div><noscript>Для онлайн-заявки необходим JavaScript. Позвоните +7 (473) 333-47-33.</noscript></form></div></dialog>
+</section><section class="section booking-section" id="book"><div class="container"><div class="booking-box"><div class="request-heading"><h2 class="section-title" id="rental-title">Уточнить стоимость и свободную дату</h2><p>Оставьте контакты — менеджер уточнит свободные даты, стоимость и условия аренды.</p><div class="rental-aside"><p class="request-switch">Планируете банкет с меню? <a aria-controls="estimate" aria-haspopup="dialog" href="#estimate">Запросить смету</a></p></div><p class="direct-contact">Или позвоните: <a href="tel:+74733334733">+7 (473) 333-47-33</a></p></div><form action="#book" class="request-form" data-kind="rental" id="leadForm" method="post"><div class="form-grid"><div class="form-group"><label for="r-name">Ваше имя</label><input autocomplete="name" class="form-control" id="r-name" maxlength="100" name="name" placeholder="Как к вам обращаться?" required="" type="text"/></div><div class="form-group"><label for="r-phone">Телефон</label><input autocomplete="tel" class="form-control" id="r-phone" inputmode="tel" maxlength="30" name="phone" placeholder="+7 (___) ___-__-__" required="" type="tel"/></div><details class="form-extra form-full"><summary>Добавить детали аренды <span>необязательно</span></summary><div class="extra-grid"><div class="form-group"><label for="r-hall">Интересующий зал</label><select class="form-control" id="r-hall" name="hall"><option value="">Помогите выбрать зал</option><option value="versal">Версаль</option><option value="eldorado">Эльдорадо</option><option value="conference">Конференц-зал «Амфитеатр»</option><option value="conference-1">Конференц-зал №1</option></select></div><div class="form-group"><label for="r-date">Дата (если известна)</label><input class="form-control" id="r-date" name="date" type="date"/></div><div class="form-group"><label for="r-guests">Количество гостей</label><input class="form-control" id="r-guests" inputmode="numeric" max="10000" min="1" name="guests" placeholder="Например, 80" type="number"/></div><div class="form-group"><label for="r-event_type">Формат события</label><select class="form-control" id="r-event_type" name="event_type"><option value="">Выберите формат</option><option value="wedding">Свадьба</option><option value="corporate">Корпоратив</option><option value="anniversary">Юбилей / банкет</option><option value="prom">Выпускной</option><option value="other">Другое</option><option value="conference">Конференция / семинар</option></select></div></div></details><div class="form-group form-full"><input name="intent" type="hidden" value="rental"/><label class="consent"><input name="consent" required="" type="checkbox"/><span>Согласен на обработку персональных данных для ответа на заявку.</span></label><button class="btn btn-brass submit-btn" disabled="" type="submit">Узнать условия аренды</button><p aria-live="polite" class="form-status" role="status"></p><p class="form-note">Отправка запроса не означает бронирование даты.</p></div></div><noscript>Для онлайн-заявки необходим JavaScript. Позвоните +7 (473) 333-47-33.</noscript></form></div></div></section></main><dialog aria-describedby="estimate-description" aria-labelledby="estimate-title" class="estimate-dialog" id="estimate"><div class="estimate-inner"><div class="dialog-heading"><h2 id="estimate-title">Рассчитать смету банкета</h2><button aria-label="Закрыть форму" class="dialog-close" type="button"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-width="1.8" viewbox="0 0 24 24" width="22"><path d="M5 5l14 14M19 5L5 19"></path></svg></button></div><p id="estimate-description">Менеджер подготовит предварительный расчёт с учётом зала, количества гостей и меню.</p><form action="#estimate" class="request-form" data-kind="estimate" id="estimateForm" method="post"><div class="form-grid"><div class="form-group"><label for="e-guests">Количество гостей</label><input class="form-control" id="e-guests" inputmode="numeric" max="10000" min="1" name="guests" placeholder="Например, 80" required="" type="number"/></div><div class="form-group"><label for="e-event_type">Формат события</label><select class="form-control" id="e-event_type" name="event_type" required=""><option value="">Выберите формат</option><option value="wedding">Свадьба</option><option value="corporate">Корпоратив</option><option value="anniversary">Юбилей / банкет</option><option value="prom">Выпускной</option><option value="other">Другое</option></select></div><div class="form-group"><label for="e-hall">Интересующий зал</label><select class="form-control" id="e-hall" name="hall"><option value="">Помогите выбрать зал</option><option value="versal">Версаль</option><option value="eldorado">Эльдорадо</option><option value="conference-1">Конференц-зал №1</option></select></div><div class="form-group"><label for="e-name">Ваше имя</label><input autocomplete="name" class="form-control" id="e-name" maxlength="100" name="name" placeholder="Как к вам обращаться?" required="" type="text"/></div><div class="form-group"><label for="e-phone">Телефон</label><input autocomplete="tel" class="form-control" id="e-phone" inputmode="tel" maxlength="30" name="phone" placeholder="+7 (___) ___-__-__" required="" type="tel"/></div><details class="estimate-extra form-full"><summary>Дата и пожелания <span>необязательно</span></summary><div class="estimate-extra-fields"><div class="form-group"><label for="e-date">Дата (если известна)</label><input class="form-control" id="e-date" name="date" type="date"/></div><div class="form-group"><label for="e-comment">Пожелания (необязательно)</label><textarea class="form-control" id="e-comment" maxlength="1000" name="comment" placeholder="Меню, бюджет на гостя, особенности рассадки"></textarea></div></div></details><div class="form-group form-full"><input name="intent" type="hidden" value="estimate"/><label class="consent"><input name="consent" required="" type="checkbox"/><span>Согласен на обработку персональных данных для ответа на заявку.</span></label><button class="btn btn-brass submit-btn" disabled="" type="submit">Получить смету банкета</button><p aria-live="polite" class="form-status" role="status"></p><p class="form-note">Отправка запроса не означает бронирование даты.</p></div></div><noscript>Для онлайн-заявки необходим JavaScript. Позвоните +7 (473) 333-47-33.</noscript></form></div></dialog>
 <!-- HERO -->
 <!-- HALLS SECTION -->
 <!-- INFRASTRUCTURE & HOTEL -->
@@ -1432,6 +1580,7 @@ body{font-family:var(--font-sans);font-size:16px;line-height:1.55}.container{pad
 <div class="footer-heading">Служба банкетов</div>
 <ul class="footer-list">
 <li><a href="tel:+74733334733" style="color: #FFFFFF; font-weight: 600;">+7 (473) 333-47-33</a></li>
+<li><span style="color: #E0E8EA;">MAX <small style="color: var(--ink-on-dark-sub); font-size: 12px;">(ссылка уточняется)</small></span></li>
 <li><a href="https://t.me/+79290064733" rel="noopener noreferrer" target="_blank">Telegram: +7-929-006-47-33</a></li>
 <li><a href="mailto:versalvrn36@mail.ru">versalvrn36@mail.ru</a></li>
 <li style="margin-top: 8px; font-size: 12px; color: var(--ink-on-dark-sub);">Просмотр залов по предварительной договорённости</li>
@@ -1470,17 +1619,18 @@ const rental=document.getElementById('leadForm'), estimate=document.getElementBy
 const dialog=document.getElementById('estimate');let estimateTrigger=null;function openEstimate(trigger){estimateTrigger=trigger;if(!dialog.open){dialog.showModal();document.documentElement.classList.add('dialog-open');dialog.querySelector('.dialog-close').focus({preventScroll:true})}}dialog.querySelector('.dialog-close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}});dialog.addEventListener('close',()=>{document.documentElement.classList.remove('dialog-open');if(estimateTrigger&&estimateTrigger.isConnected)estimateTrigger.focus({preventScroll:true})});
 const labels={rental:'Узнать условия аренды',visit:'Записаться на просмотр',estimate:'Получить смету банкета'};
 function setIntent(form,value){form.elements.intent.value=value;form.querySelector('[type=submit]').textContent=labels[value]}
-document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const href=a.getAttribute('href');if(href==='#book'||href==='#estimate'){const form=href==='#book'?rental:estimate;const intent=href==='#book'?(a.dataset.intent==='visit'?'visit':'rental'):'estimate';setIntent(form,intent);if(a.dataset.hall){form.elements.hall.value=a.dataset.hall;if(form===rental){form.querySelector('details').open=true;form.elements.event_type.value=a.dataset.hall==='conference'?'conference':''}goal('hall_select',{hall:a.dataset.hall,intent})}if(form===estimate){e.preventDefault();if(!a.dataset.hall){const selected=rental.elements.hall.value;if(['versal','eldorado','vip'].includes(selected))estimate.elements.hall.value=selected;else estimate.elements.hall.value=''}openEstimate(a)}goal('lead_cta',{intent,hall:form.elements.hall.value});}if(a.href.startsWith('tel:'))goal('phone_click');if(a.href.includes('t.me/'))goal('messenger_click');if(a.dataset.legal==='pending'){e.preventDefault();a.textContent='Политика обработки данных ещё не подключена (демо)';}});
+document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const href=a.getAttribute('href');if(href==='#book'||href==='#estimate'){const form=href==='#book'?rental:estimate;const intent=href==='#book'?(a.dataset.intent==='visit'?'visit':'rental'):'estimate';setIntent(form,intent);if(a.dataset.hall){form.elements.hall.value=a.dataset.hall;if(form===rental){form.querySelector('details').open=true;form.elements.event_type.value=['conference','conference-1'].includes(a.dataset.hall)?'conference':''}goal('hall_select',{hall:a.dataset.hall,intent})}if(form===estimate){e.preventDefault();if(!a.dataset.hall){const selected=rental.elements.hall.value;if(['versal','eldorado','conference-1'].includes(selected))estimate.elements.hall.value=selected;else estimate.elements.hall.value=''}openEstimate(a)}goal('lead_cta',{intent,hall:form.elements.hall.value});}if(a.href.startsWith('tel:'))goal('phone_click');if(a.href.includes('t.me/'))goal('messenger_click');if(a.dataset.legal==='pending'){e.preventDefault();a.textContent='Политика обработки данных ещё не подключена (демо)';}});
 const now=new Date();const today=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
 for(const form of [rental,estimate]){const submit=form.querySelector('[type=submit]'), status=form.querySelector('.form-status'), phone=form.elements.phone;form.elements.date.min=today;submit.disabled=false;let started=false;form.addEventListener('input',()=>{phone.setCustomValidity('');if(!started){started=true;goal('form_start',{intent:form.elements.intent.value})}});form.addEventListener('submit',async e=>{e.preventDefault();status.textContent='';const digits=phone.value.replace(/\D/g,'');if(digits.length<10||digits.length>15){phone.setCustomValidity('Проверьте номер телефона');phone.reportValidity();return}if(!CONFIG.endpoint){status.textContent='Демонстрационный режим: отправка ещё не подключена. Заявка не отправлена. Для связи позвоните +7 (473) 333-47-33.';return}submit.disabled=true;submit.textContent='Отправляем…';const payload=Object.fromEntries(new FormData(form));try{for(const k of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','yclid']){const v=new URLSearchParams(location.search).get(k);if(v)payload[k]=v}const res=await fetch(CONFIG.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});if(!res.ok)throw Error('server');const result=await res.json();if(result.ok!==true)throw Error('not accepted');goal('lead_success',{hall:payload.hall,intent:payload.intent});goal(payload.intent==='estimate'?'estimate_success':payload.intent==='visit'?'visit_success':'rental_success');form.reset();setIntent(form,form.dataset.kind);if(form.querySelector('details'))form.querySelector('details').open=false;started=false;status.textContent='Заявка отправлена. Менеджер свяжется с вами.'}catch(err){status.textContent='Не удалось отправить заявку. Попробуйте ещё раз или позвоните нам.'}finally{submit.disabled=false;submit.textContent=labels[form.elements.intent.value]}})}
 // Video loop is powered by optimized animated WebP with zero controls and no text overlay
 const bar=document.querySelector('.mobile-bar');const visible=new Set();const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting)visible.add(entry.target);else visible.delete(entry.target)}bar.classList.toggle('is-hidden',visible.size>0)},{threshold:0.1});for(const box of document.querySelectorAll('.booking-box,.estimate-box'))observer.observe(box);
 
-// Carousel controller with touch swipe and dot indicators
+// Carousel controller with touch swipe, click zones, counter, and dot indicators
 document.querySelectorAll('[data-carousel]').forEach(function(carousel) {
   var track = carousel.querySelector('.carousel-track');
   var slides = carousel.querySelectorAll('.carousel-slide');
   var dots = carousel.querySelectorAll('.carousel-dot');
+  var counter = carousel.querySelector('.carousel-counter');
   var current = 0;
   var count = slides.length;
   if (count <= 1) return;
@@ -1488,6 +1638,7 @@ document.querySelectorAll('[data-carousel]').forEach(function(carousel) {
   function goTo(index) {
     current = (index + count) % count;
     track.style.transform = 'translateX(-' + (current * 100) + '%)';
+    if (counter) counter.textContent = (current + 1) + ' / ' + count;
     dots.forEach(function(dot, i) {
       dot.classList.toggle('is-active', i === current);
       dot.setAttribute('aria-current', i === current ? 'true' : 'false');
@@ -1501,6 +1652,17 @@ document.querySelectorAll('[data-carousel]').forEach(function(carousel) {
       var idx = parseInt(dot.getAttribute('data-index'), 10);
       goTo(idx);
     });
+  });
+
+  var lastSwipeAt = 0;
+
+  carousel.addEventListener('click', function(e) {
+    if (e.target.closest('.carousel-dot')) return;
+    if (Date.now() - lastSwipeAt < 350) return;
+    var rect = carousel.getBoundingClientRect();
+    var clickX = e.clientX - rect.left;
+    if (clickX < rect.width * 0.35) goTo(current - 1);
+    else goTo(current + 1);
   });
 
   var startX = 0;
@@ -1523,6 +1685,7 @@ document.querySelectorAll('[data-carousel]').forEach(function(carousel) {
     isSwiping = false;
     var diff = startX - moveX;
     if (Math.abs(diff) > 40) {
+      lastSwipeAt = Date.now();
       if (diff > 0) goTo(current + 1);
       else goTo(current - 1);
     }
