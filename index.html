@@ -1223,26 +1223,57 @@ body{font-family:var(--font-sans);font-size:16px;line-height:1.55}.container{pad
 }
 .trust-grid {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 14px;
-  margin-top: 24px;
+  margin-top: 28px;
 }
-.trust-slot {
-  aspect-ratio: 16 / 9;
-  border: 1px dashed rgba(32, 60, 75, 0.28);
-  border-radius: 2px;
+.trust-card {
+  height: 112px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
   background: #f8f9f9;
-  display: grid;
-  place-items: center;
-  padding: 12px;
-  text-align: center;
-  font-size: 12px;
-  font-weight: 500;
-  color: var(--ink-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 22px;
+  transition: border-color var(--transition), background-color var(--transition);
+}
+.trust-card:hover {
+  border-color: rgba(32, 60, 75, 0.34);
+  background: #ffffff;
+}
+.trust-logo {
+  display: block;
+  max-width: 100%;
+  max-height: 46px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  transition: transform var(--transition);
+}
+.trust-card:hover .trust-logo {
+  transform: scale(1.03);
+}
+.trust-logo--bold {
+  max-height: 40px;
+}
+.trust-logo--wide {
+  max-height: 42px;
+  max-width: 92%;
+}
+.trust-logo--gov {
+  max-height: 54px;
+  max-width: 96%;
+}
+.trust-logo--compact {
+  max-height: 54px;
+}
+.trust-logo--tall {
+  max-height: 76px;
 }
 @media (max-width: 1000px) {
   .trust-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media (max-width: 767px) {
@@ -1278,6 +1309,29 @@ body{font-family:var(--font-sans);font-size:16px;line-height:1.55}.container{pad
   .trust-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
+    margin-top: 20px;
+  }
+  .trust-card {
+    height: 88px;
+    padding: 12px 14px;
+  }
+  .trust-logo {
+    max-height: 36px;
+  }
+  .trust-logo--bold {
+    max-height: 32px;
+  }
+  .trust-logo--wide {
+    max-height: 34px;
+  }
+  .trust-logo--gov {
+    max-height: 44px;
+  }
+  .trust-logo--compact {
+    max-height: 44px;
+  }
+  .trust-logo--tall {
+    max-height: 60px;
   }
 }
 </style></head>
@@ -1598,15 +1652,19 @@ body{font-family:var(--font-sans);font-size:16px;line-height:1.55}.container{pad
 <div class="container">
 <div class="section-header">
 <h2 class="section-title">Нам доверяют</h2>
-<p class="section-intro">Раздел подготовлен к наполнению — логотипы компаний-клиентов и партнёров будут размещены после согласования списка.</p>
+<p class="section-intro">Крупные компании, государственные организации и событийные агентства выбирают комплекс «Версаль» для проведения форумов, конференций и торжественных мероприятий.</p>
 </div>
-<div class="trust-grid" aria-label="Сетка логотипов клиентов (в подготовке)">
-<div class="trust-slot">Логотип компании</div>
-<div class="trust-slot">Логотип компании</div>
-<div class="trust-slot">Логотип компании</div>
-<div class="trust-slot">Логотип компании</div>
-<div class="trust-slot">Логотип компании</div>
-<div class="trust-slot">Логотип компании</div>
+<div class="trust-grid" aria-label="Партнёры и клиенты комплекса «Версаль»">
+<div class="trust-card" title="ОАО «РЖД»"><img alt="РЖД" class="trust-logo trust-logo--bold" decoding="async" height="228" loading="lazy" src="./assets/logos/partners/rzd.webp" width="520"/></div>
+<div class="trust-card" title="СберБанк"><img alt="СберБанк" class="trust-logo trust-logo--wide" decoding="async" height="84" loading="lazy" src="./assets/logos/partners/sber.webp" width="520"/></div>
+<div class="trust-card" title="ТНС Энерго"><img alt="ТНС Энерго" class="trust-logo trust-logo--wide" decoding="async" height="114" loading="lazy" src="./assets/logos/partners/tns-energo.webp" width="520"/></div>
+<div class="trust-card" title="Магнит"><img alt="Магнит" class="trust-logo trust-logo--compact" decoding="async" height="320" loading="lazy" src="./assets/logos/partners/magnit.webp" width="319"/></div>
+<div class="trust-card" title="Россельхозбанк"><img alt="Россельхозбанк (РСХБ)" class="trust-logo trust-logo--wide" decoding="async" height="98" loading="lazy" src="./assets/logos/partners/rshb.webp" width="520"/></div>
+<div class="trust-card" title="Правительство Воронежской области"><img alt="Правительство Воронежской области" class="trust-logo trust-logo--gov" decoding="async" height="140" loading="lazy" src="./assets/logos/partners/gov-vrn.webp" width="520"/></div>
+<div class="trust-card" title="Избирательная комиссия Воронежской области"><img alt="Избирательная комиссия Воронежской области" class="trust-logo trust-logo--tall" decoding="async" height="320" loading="lazy" src="./assets/logos/partners/izbirkom-vrn.webp" width="320"/></div>
+<div class="trust-card" title="Управление молодёжной политики Правительства Воронежской области"><img alt="Управление молодёжной политики Правительства Воронежской области" class="trust-logo trust-logo--tall" decoding="async" height="320" loading="lazy" src="./assets/logos/partners/molodezh-vrn.webp" width="495"/></div>
+<div class="trust-card" title="Росмолодёжь.Форумы"><img alt="Росмолодёжь.Форумы" class="trust-logo trust-logo--wide" decoding="async" height="87" loading="lazy" src="./assets/logos/partners/rosmolodezh.webp" width="400"/></div>
+<div class="trust-card" title="Cliff Event"><img alt="Cliff Event" class="trust-logo trust-logo--tall" decoding="async" height="320" loading="lazy" src="./assets/logos/partners/cliff-event.webp" width="303"/></div>
 </div>
 </div>
 </section>
