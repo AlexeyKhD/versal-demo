@@ -1163,25 +1163,6 @@ body{font-family:var(--font-sans);font-size:16px;line-height:1.55}.container{pad
   color: #d9e3e8;
   max-width: 420px;
 }
-.max-copy-btn {
-  background: none;
-  border: 0;
-  padding: 0;
-  font: inherit;
-  color: inherit;
-  cursor: pointer;
-  text-align: left;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-.max-copy-btn:hover {
-  color: #ffffff;
-}
-.max-copy-note {
-  margin-left: 8px;
-  font-size: 12px;
-  color: #d6b98b;
-}
 .gallery-item--video {
   background: #172b36;
 }
@@ -1740,8 +1721,8 @@ body{font-family:var(--font-sans);font-size:16px;line-height:1.55}.container{pad
 <div class="footer-heading">Служба банкетов</div>
 <ul class="footer-list">
 <li><a href="tel:+74733334733" style="color: #FFFFFF; font-weight: 600;">+7 (473) 333-47-33</a></li>
-<li><a href="https://t.me/+79290064733" rel="noopener noreferrer" target="_blank">Telegram: +7-929-006-47-33</a></li>
-<li><button type="button" class="max-copy-btn" data-copy="+79290064733" title="Нажмите, чтобы скопировать номер для MAX">MAX: +7-929-006-47-33</button><span class="max-copy-note" aria-live="polite"></span></li>
+<li><a href="https://t.me/versal_vrn" rel="noopener noreferrer" target="_blank">Telegram</a></li>
+<li><a href="https://web.max.ru/90917234" rel="noopener noreferrer" target="_blank">MAX</a></li>
 <li><a href="mailto:versalvrn36@mail.ru">versalvrn36@mail.ru</a></li>
 <li style="margin-top: 8px; font-size: 12px; color: var(--ink-on-dark-sub);">Просмотр залов по предварительной договорённости</li>
 </ul>
@@ -1779,7 +1760,7 @@ const rental=document.getElementById('leadForm'), estimate=document.getElementBy
 const dialog=document.getElementById('estimate');let estimateTrigger=null;function openEstimate(trigger){estimateTrigger=trigger;if(!dialog.open){dialog.showModal();document.documentElement.classList.add('dialog-open');dialog.querySelector('.dialog-close').focus({preventScroll:true})}}dialog.querySelector('.dialog-close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}});dialog.addEventListener('close',()=>{document.documentElement.classList.remove('dialog-open');if(estimateTrigger&&estimateTrigger.isConnected)estimateTrigger.focus({preventScroll:true})});
 const labels={rental:'Узнать условия аренды',visit:'Записаться на просмотр',estimate:'Получить смету банкета'};
 function setIntent(form,value){form.elements.intent.value=value;form.querySelector('[type=submit]').textContent=labels[value]}
-document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const href=a.getAttribute('href');if(href==='#book'||href==='#estimate'){const form=href==='#book'?rental:estimate;const intent=href==='#book'?(a.dataset.intent==='visit'?'visit':'rental'):'estimate';setIntent(form,intent);if(a.dataset.hall){form.elements.hall.value=a.dataset.hall;if(form===rental){form.querySelector('details').open=true;form.elements.event_type.value=['conference','conference-1'].includes(a.dataset.hall)?'conference':''}goal('hall_select',{hall:a.dataset.hall,intent})}if(form===estimate){e.preventDefault();if(!a.dataset.hall){const selected=rental.elements.hall.value;if(['versal','eldorado','conference-1'].includes(selected))estimate.elements.hall.value=selected;else estimate.elements.hall.value=''}openEstimate(a)}goal('lead_cta',{intent,hall:form.elements.hall.value});}if(a.href.startsWith('tel:'))goal('phone_click');if(a.href.includes('t.me/'))goal('messenger_click');if(a.dataset.legal==='pending'){e.preventDefault();a.textContent='Политика обработки данных ещё не подключена (демо)';}});
+document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const href=a.getAttribute('href');if(href==='#book'||href==='#estimate'){const form=href==='#book'?rental:estimate;const intent=href==='#book'?(a.dataset.intent==='visit'?'visit':'rental'):'estimate';setIntent(form,intent);if(a.dataset.hall){form.elements.hall.value=a.dataset.hall;if(form===rental){form.querySelector('details').open=true;form.elements.event_type.value=['conference','conference-1'].includes(a.dataset.hall)?'conference':''}goal('hall_select',{hall:a.dataset.hall,intent})}if(form===estimate){e.preventDefault();if(!a.dataset.hall){const selected=rental.elements.hall.value;if(['versal','eldorado','conference-1'].includes(selected))estimate.elements.hall.value=selected;else estimate.elements.hall.value=''}openEstimate(a)}goal('lead_cta',{intent,hall:form.elements.hall.value});}if(a.href.startsWith('tel:'))goal('phone_click');if(a.href.includes('t.me/')||a.href.includes('max.ru/'))goal('messenger_click');if(a.dataset.legal==='pending'){e.preventDefault();a.textContent='Политика обработки данных ещё не подключена (демо)';}});
 const now=new Date();const today=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
 for(const form of [rental,estimate]){const submit=form.querySelector('[type=submit]'), status=form.querySelector('.form-status'), phone=form.elements.phone;form.elements.date.min=today;submit.disabled=false;let started=false;form.addEventListener('input',()=>{phone.setCustomValidity('');if(!started){started=true;goal('form_start',{intent:form.elements.intent.value})}});form.addEventListener('submit',async e=>{e.preventDefault();status.textContent='';const digits=phone.value.replace(/\D/g,'');if(digits.length<10||digits.length>15){phone.setCustomValidity('Проверьте номер телефона');phone.reportValidity();return}if(!CONFIG.endpoint){status.textContent='Демонстрационный режим: отправка ещё не подключена. Заявка не отправлена. Для связи позвоните +7 (473) 333-47-33.';return}submit.disabled=true;submit.textContent='Отправляем…';const payload=Object.fromEntries(new FormData(form));try{for(const k of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','yclid']){const v=new URLSearchParams(location.search).get(k);if(v)payload[k]=v}const res=await fetch(CONFIG.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});if(!res.ok)throw Error('server');const result=await res.json();if(result.ok!==true)throw Error('not accepted');goal('lead_success',{hall:payload.hall,intent:payload.intent});goal(payload.intent==='estimate'?'estimate_success':payload.intent==='visit'?'visit_success':'rental_success');form.reset();setIntent(form,form.dataset.kind);if(form.querySelector('details'))form.querySelector('details').open=false;started=false;status.textContent='Заявка отправлена. Менеджер свяжется с вами.'}catch(err){status.textContent='Не удалось отправить заявку. Попробуйте ещё раз или позвоните нам.'}finally{submit.disabled=false;submit.textContent=labels[form.elements.intent.value]}})}
 // Video loop is powered by optimized animated WebP with zero controls and no text overlay
@@ -1848,25 +1829,6 @@ document.querySelectorAll('[data-carousel]').forEach(function(carousel) {
       lastSwipeAt = Date.now();
       if (diff > 0) goTo(current + 1);
       else goTo(current - 1);
-    }
-  });
-});
-
-document.querySelectorAll('.max-copy-btn').forEach(function(btn) {
-  btn.addEventListener('click', function() {
-    var num = btn.getAttribute('data-copy') || '+79290064733';
-    var note = btn.parentElement && btn.parentElement.querySelector('.max-copy-note');
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(num).then(function() {
-        if (note) {
-          note.textContent = '· скопировано';
-          setTimeout(function() { note.textContent = ''; }, 2500);
-        }
-      }).catch(function() {
-        if (note) note.textContent = '· ' + num;
-      });
-    } else if (note) {
-      note.textContent = '· ' + num;
     }
   });
 });
